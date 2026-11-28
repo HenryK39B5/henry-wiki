@@ -1,0 +1,1 @@
+function e(e,t=`/`){if(/^(https?:|mailto:|tel:|#)/i.test(e))return e;let n=`/${t.split(`/`).filter(Boolean).join(`/`)}`;return`${n===`/`?``:n}/${e.replace(/^\/+/,``)}`}export{e as t};

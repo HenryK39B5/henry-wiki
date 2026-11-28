@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper.CJSN3E2K.js";var t=document.querySelector(`[data-graph-src]`);t&&e(()=>import(`./graph.BAxPi6ev.js`).then(e=>e.mountGraph(t)),[]).catch(()=>{t.querySelector(`.graph-status`).textContent=`关系图暂不可用，仍可浏览节点链接。`});
